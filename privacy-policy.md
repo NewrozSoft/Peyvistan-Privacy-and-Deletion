@@ -3,7 +3,7 @@
 **Last updated / Dîrok:** December 29, 2026  
 **App / Bername:** Peyvistan (`com.newrozSoft.peyvistan`)  
 **Developer / Pêşdebir:** newrozSoft (Walî Bedelpûr)  
-**Contact / Têkilî:** newrozsoft@gmail.com  
+**Contact / Têkilî:** navdar2000@gmail.com  
 **Web Page / Malper:** [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/)
 
 ---
@@ -65,5 +65,5 @@ Tu dikarî rasterast li ser malpera [https://newrozsoft.github.io/Peyvistan-Priv
 
 ## Contact / Têkilî
 - **Developer / Pêşdebir:** newrozSoft (Walî Bedelpûr)
-- **Email:** [newrozsoft@gmail.com](mailto:newrozsoft@gmail.com)
+- **Email:** [navdar2000@gmail.com](mailto:navdar2000@gmail.com)
 - **Repository / Malper:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)
