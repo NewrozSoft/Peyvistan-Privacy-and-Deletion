@@ -15,6 +15,7 @@
             --text-secondary: #6c757d;
             --border: #e9ecef;
             --danger: #d32f2f;
+            --danger-dark: #b71c1c;
         }
 
         @media (prefers-color-scheme: dark) {
@@ -28,6 +29,7 @@
                 --text-secondary: #a0a0a0;
                 --border: #333333;
                 --danger: #ef5350;
+                --danger-dark: #e53935;
             }
         }
 
@@ -165,6 +167,51 @@
             margin: 20px 0;
         }
 
+        .deletion-form-card {
+            background: var(--bg);
+            border: 2px solid var(--danger);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font-size: 15px;
+        }
+
+        .btn-danger {
+            background-color: var(--danger);
+            color: #ffffff;
+            border: none;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            width: 100%;
+        }
+
+        .btn-danger:hover {
+            background-color: var(--danger-dark);
+        }
+
         .contact-card {
             background: var(--bg);
             border: 1px solid var(--border);
@@ -193,7 +240,7 @@
 <div class="container">
     <header>
         <div class="app-badge">P</div>
-        <h1>Peyvistan — Privacy & Data Policies</h1>
+        <h1>Peyvistan — Privacy Policy & Account Deletion</h1>
         <p class="meta">
             <strong>App:</strong> Peyvistan (<code>com.newrozSoft.peyvistan</code>) |
             <strong>Developer:</strong> newrozSoft (Walî Bedelpûr) |
@@ -203,13 +250,13 @@
 
     <nav>
         <button id="tab-privacy-btn" class="active" onclick="switchTab('privacy')">Privacy Policy</button>
-        <button id="tab-deletion-btn" onclick="switchTab('deletion')">Account Deletion</button>
+        <button id="tab-deletion-btn" onclick="switchTab('deletion')">Account Deletion Request</button>
     </nav>
 
     <!-- PRIVACY POLICY TAB -->
     <div id="tab-privacy" class="tab-content active">
         <div class="highlight-box">
-            <strong>Summary:</strong> Peyvistan is played <strong>100% offline</strong> without registration. We do not show ads, sell personal data, or use tracking analytics. Online data is used solely when you voluntarily sign in with Google for cloud backup and leaderboards.
+            <strong>Summary:</strong> Peyvistan is played <strong>100% offline</strong> without mandatory registration. We do not show ads, sell personal data, or use tracking analytics. Online features are used solely when you voluntarily sign in with Google for cloud backup and leaderboards.
         </div>
 
         <h2>1. Executive Overview</h2>
@@ -255,18 +302,34 @@
         <div class="contact-card">
             <p><strong>Developer:</strong> newrozSoft (Walî Bedelpûr)</p>
             <p><strong>Email:</strong> <a href="mailto:newrozsoft@gmail.com">newrozsoft@gmail.com</a></p>
-            <p><strong>Repository:</strong> <a href="https://github.com/NewrozSoft/Users" target="_blank" rel="noopener">https://github.com/NewrozSoft/Users</a></p>
+            <p><strong>Repository:</strong> <a href="https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion" target="_blank" rel="noopener">https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion</a></p>
         </div>
     </div>
 
     <!-- ACCOUNT DELETION TAB -->
     <div id="tab-deletion" class="tab-content">
         <div class="danger-box">
-            <strong>Account Deletion:</strong> You have full control over your cloud data. You can delete your cloud save, leaderboard scores, and online account directly in the Game or via email request.
+            <strong>Google Play Account Deletion Compliance:</strong> As required by Google Play policy, users can request full deletion of their account, cloud saves, and leaderboard data directly through this website or inside the app.
         </div>
 
-        <h2>1. In-App Account Deletion (Instant)</h2>
-        <p>To delete your online account and cloud data inside the Game:</p>
+        <h2>1. Submit Online Account Deletion Request (Web Form)</h2>
+        <p>You can request full account and online data deletion using the form below without needing to re-install or open the mobile app:</p>
+
+        <div class="deletion-form-card">
+            <h3 style="margin-bottom: 16px; color: var(--danger);">Online Account Deletion Request Form</h3>
+            <div class="form-group">
+                <label for="userEmail">Google Account Email Address:</label>
+                <input type="email" id="userEmail" placeholder="your-email@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="userNotes">Player Name / Optional Notes:</label>
+                <input type="text" id="userNotes" placeholder="Optional: your in-game display name or Firebase UID">
+            </div>
+            <button class="btn-danger" onclick="submitDeletionRequest()">Submit Account Deletion Request / ارسال درخواست حذف حساب</button>
+        </div>
+
+        <h2>2. In-App Account Deletion (Instant)</h2>
+        <p>You can also perform instant deletion directly inside the mobile app:</p>
         <ul>
             <li>1. Open <strong>Peyvistan</strong> and go to the <strong>Main Menu</strong>.</li>
             <li>2. Tap the <strong>Trophy / Leaderboard icon</strong> (<em>"20 Lîstikvanên Pêşîn"</em>).</li>
@@ -275,22 +338,20 @@
             <li>5. Confirm with <strong>"Erê, jê bibe"</strong> (Yes, delete).</li>
         </ul>
 
-        <h2>2. Data That Is Deleted</h2>
+        <h2>3. Data Permanently Erased</h2>
+        <p>Upon receiving your deletion request, the following online records are permanently deleted within 30 days (or instantly if deleted in-app):</p>
         <ul>
-            <li>Your <strong>Cloud Save</strong> (<code>users/{uid}</code>) in Cloud Firestore.</li>
-            <li>Your <strong>Leaderboard entry</strong> (<code>leaderboard/{uid}</code>) and high score.</li>
+            <li>Your <strong>Cloud Save</strong> (<code>users/{uid}</code>) in Cloud Firestore (wallet, coins, hints, level progress).</li>
+            <li>Your <strong>Leaderboard entry</strong> (<code>leaderboard/{uid}</code>) and cumulative score.</li>
             <li>Your <strong>Firebase Authentication account</strong>.</li>
         </ul>
 
-        <h2>3. Delete Account via Email Request</h2>
-        <p>If you cannot access the Game, send an email to <strong>newrozsoft@gmail.com</strong> from the Google email address used for sign-in with the subject line <code>Peyvistan Account Deletion Request</code>. All cloud data will be removed within 30 days.</p>
-
         <h2>4. Local Device Data</h2>
-        <p>Offline progress stored on your physical phone is not affected by cloud deletion. To clear local data, go to <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
+        <p>Offline progress saved on your physical phone is stored locally. To erase local device data, clear app data in <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
     </div>
 
     <footer>
-        <p>&copy; 2026 newrozSoft (Walî Bedelpûr). All rights reserved. | Hosted on <a href="https://github.com/NewrozSoft/Users" target="_blank" rel="noopener">GitHub</a></p>
+        <p>&copy; 2026 newrozSoft (Walî Bedelpûr). All rights reserved. | Hosted on <a href="https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion" target="_blank" rel="noopener">GitHub</a></p>
     </footer>
 </div>
 
@@ -301,6 +362,28 @@
 
         document.getElementById('tab-' + tabName).classList.add('active');
         document.getElementById('tab-' + tabName + '-btn').classList.add('active');
+    }
+
+    function submitDeletionRequest() {
+        const email = document.getElementById('userEmail').value.trim();
+        const notes = document.getElementById('userNotes').value.trim();
+
+        if (!email) {
+            alert('Please enter your Google Account Email Address.');
+            return;
+        }
+
+        const subject = encodeURIComponent('Peyvistan Account Deletion Request');
+        const bodyText = encodeURIComponent(
+            `Hello newrozSoft,\n\nI request the permanent deletion of my account and cloud data for the app Peyvistan (com.newrozSoft.peyvistan).\n\nAccount Email: ${email}\nNotes / Display Name: ${notes || 'N/A'}\n\nPlease delete my Cloud Firestore save data, leaderboard entry, and Firebase Authentication account.\n\nThank you.`
+        );
+
+        window.location.href = `mailto:newrozsoft@gmail.com?subject=${subject}&body=${bodyText}`;
+    }
+
+    // Auto switch tab if URL contains #deletion
+    if (window.location.hash === '#deletion') {
+        switchTab('deletion');
     }
 </script>
 </body>

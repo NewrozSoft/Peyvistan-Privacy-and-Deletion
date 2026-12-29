@@ -1,13 +1,12 @@
 # Privacy Policy & Account Deletion — Peyvistan
 
-This repository (`https://github.com/NewrozSoft/Users`) hosts the official **Privacy Policy** and **Account Deletion Guidelines** for the Android application **Peyvistan** (`com.newrozSoft.peyvistan`), published by **newrozSoft (Walî Bedelpûr)**.
+This repository (`https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion`) hosts the official **Privacy Policy** and **Account Deletion Web Portal** for the Android application **Peyvistan** (`com.newrozSoft.peyvistan`), published by **newrozSoft (Walî Bedelpûr)**.
 
 ---
 
 ## Quick Links
-- 🌐 **Web Version:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users) (or `index.html` via GitHub Pages)
-- 📜 [Privacy Policy Document](#privacy-policy)
-- 🗑️ [Account Deletion Policy Document](#account-deletion)
+- 🌐 **Privacy Policy Web Page:** [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/)
+- 🗑️ **Online Account Deletion Request Portal:** [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion)
 
 ---
 
@@ -42,29 +41,33 @@ When you choose to sign in with Google:
 - `android.permission.INTERNET`: Used exclusively for Google Sign-In, Cloud Save, and Leaderboards.
 - `android.permission.VIBRATE`: Used for game haptic feedback.
 
-### 5. Third-Party Links & Services
-- [Google Privacy Policy](https://policies.google.com/privacy)
-- [Firebase Privacy & Security Guidelines](https://firebase.google.com/support/privacy)
-
 ---
 
-## Account Deletion
+## Account Deletion Policy (Google Play Policy Compliant)
 
-### In-App Deletion
+Users have full right and ability to request deletion of their account and associated data.
+
+### Option 1: Online Web Form Deletion Request (Recommended for Web Users)
+Users can request deletion directly via our web portal without reinstalling the app:
+1. Visit: [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion)
+2. Enter your Google Account Email.
+3. Click **"Submit Account Deletion Request"**.
+
+### Option 2: In-App Instant Deletion
 1. Open **Peyvistan** -> Go to **Main Menu**.
 2. Tap the **Leaderboard (trophy icon)**.
 3. Sign in with Google if not already signed in.
 4. Tap **"Hesabê min jê bibe"** (Delete my account).
 5. Confirm with **"Erê, jê bibe"** (Yes, delete).
 
-In-app deletion immediately erases your Cloud Firestore save (`users/{uid}`), leaderboard record (`leaderboard/{uid}`), and Firebase Authentication account.
-
-### Email Request Deletion
-Send an email to [newrozsoft@gmail.com](mailto:newrozsoft@gmail.com) from your Google email address with the subject line `Peyvistan Account Deletion Request`. Cloud data will be removed within 30 days.
+### Data Deleted
+- Cloud Firestore Save Data (`users/{uid}`)
+- Leaderboard entry (`leaderboard/{uid}`)
+- Firebase Authentication Account
 
 ---
 
 ## Contact Developer
 - **Developer:** newrozSoft (Walî Bedelpûr)
 - **Contact Email:** [newrozsoft@gmail.com](mailto:newrozsoft@gmail.com)
-- **Official Repository:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users)
+- **Official Repository:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)

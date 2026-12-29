@@ -5,7 +5,7 @@
 **App:** Peyvistan (`com.newrozSoft.peyvistan`)  
 **Developer:** newrozSoft (Walî Bedelpûr)  
 **Contact:** newrozsoft@gmail.com  
-**Privacy Policy Web Page:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users)
+**Privacy Policy Web Page:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)
 
 Peyvistan ("the Game", "we", "us") is a Kurdish (Kurmanji) word puzzle game for Android. This Privacy Policy explains what information the Game processes, why, how it is protected, and your choices regarding your data.
 
@@ -100,7 +100,7 @@ Peyvistan is a general-audience word puzzle game and is not directed at children
 
 ## 8. Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page and on our official repository page at [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users) with an updated revision date.
+We may update this Privacy Policy from time to time. Any changes will be posted on this page and on our official repository page at [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion) with an updated revision date.
 
 ---
 
@@ -110,4 +110,4 @@ If you have any questions or concerns regarding this Privacy Policy or your data
 
 - **Developer:** newrozSoft (Walî Bedelpûr)
 - **Email:** [newrozsoft@gmail.com](mailto:newrozsoft@gmail.com)
-- **Website / Repository:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users)
+- **Website / Repository:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)

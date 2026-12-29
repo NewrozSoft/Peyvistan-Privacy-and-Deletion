@@ -5,7 +5,7 @@
 **App:** Peyvistan (`com.newrozSoft.peyvistan`)  
 **Developer:** newrozSoft (Walî Bedelpûr)  
 **Contact:** newrozsoft@gmail.com  
-**Privacy Policy Web Page:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users)
+**Privacy Policy Web Page:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)
 
 Peyvistan allows you to play the entire campaign offline without creating an account. If you chose to sign in with Google to use cloud backup and leaderboards, you have full control to permanently delete your account and online data at any time.
 
@@ -60,4 +60,4 @@ For questions regarding account or data deletion:
 
 - **Developer:** newrozSoft (Walî Bedelpûr)
 - **Email:** [newrozsoft@gmail.com](mailto:newrozsoft@gmail.com)
-- **Repository:** [https://github.com/NewrozSoft/Users](https://github.com/NewrozSoft/Users)
+- **Repository:** [https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion](https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion)
