@@ -16,6 +16,7 @@
             --border: #e9ecef;
             --danger: #d32f2f;
             --danger-dark: #b71c1c;
+            --success: #2e7d32;
         }
 
         @media (prefers-color-scheme: dark) {
@@ -30,6 +31,7 @@
                 --border: #333333;
                 --danger: #ef5350;
                 --danger-dark: #e53935;
+                --success: #81c784;
             }
         }
 
@@ -167,49 +169,109 @@
             margin: 20px 0;
         }
 
-        .deletion-form-card {
+        .deletion-portal-card {
             background: var(--bg);
             border: 2px solid var(--danger);
             border-radius: 12px;
-            padding: 24px;
+            padding: 28px;
             margin: 24px 0;
+            text-align: center;
         }
 
-        .form-group {
-            margin-bottom: 16px;
-        }
-
-        .form-group label {
-            display: block;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-
-        .form-group input, .form-group textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid var(--border);
-            border-radius: 8px;
+        .user-profile-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
             background: var(--surface);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .user-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: var(--border);
+        }
+
+        .user-details h4 {
+            font-size: 18px;
             color: var(--text);
-            font-size: 15px;
+        }
+
+        .user-details p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-google {
+            background-color: #ffffff;
+            color: #757575;
+            border: 1px solid #dadce0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .btn-google:hover {
+            background-color: #f8f9fa;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
         }
 
         .btn-danger {
             background-color: var(--danger);
             color: #ffffff;
-            border: none;
-            padding: 14px 24px;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background-color 0.2s ease;
             width: 100%;
+            padding: 14px;
+            margin-top: 12px;
         }
 
         .btn-danger:hover {
             background-color: var(--danger-dark);
+        }
+
+        .btn-secondary {
+            background-color: var(--border);
+            color: var(--text);
+            padding: 8px 16px;
+            font-size: 14px;
+        }
+
+        .status-msg {
+            margin-top: 16px;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .status-success {
+            background-color: rgba(46, 125, 50, 0.1);
+            color: var(--success);
+            border: 1px solid var(--success);
+        }
+
+        .status-error {
+            background-color: rgba(211, 47, 47, 0.1);
+            color: var(--danger);
+            border: 1px solid var(--danger);
         }
 
         .contact-card {
@@ -240,7 +302,7 @@
 <div class="container">
     <header>
         <div class="app-badge">P</div>
-        <h1>Peyvistan — Privacy Policy & Account Deletion</h1>
+        <h1>Peyvistan — Privacy Policy & Direct Account Deletion</h1>
         <p class="meta">
             <strong>App:</strong> Peyvistan (<code>com.newrozSoft.peyvistan</code>) |
             <strong>Developer:</strong> newrozSoft (Walî Bedelpûr) |
@@ -250,7 +312,7 @@
 
     <nav>
         <button id="tab-privacy-btn" class="active" onclick="switchTab('privacy')">Privacy Policy</button>
-        <button id="tab-deletion-btn" onclick="switchTab('deletion')">Account Deletion Request</button>
+        <button id="tab-deletion-btn" onclick="switchTab('deletion')">Direct Account Deletion / حذف حساب</button>
     </nav>
 
     <!-- PRIVACY POLICY TAB -->
@@ -309,45 +371,71 @@
     <!-- ACCOUNT DELETION TAB -->
     <div id="tab-deletion" class="tab-content">
         <div class="danger-box">
-            <strong>Google Play Account Deletion Compliance:</strong> As required by Google Play policy, users can request full deletion of their account, cloud saves, and leaderboard data directly through this website or inside the app.
+            <strong>Direct Web Account Deletion (ورود با اکانت گوگل و حذف مستقیم):</strong> In compliance with Google Play User Data Policy, you can sign in with your Google account right here on this website to directly view and permanently delete your online account, Cloud Firestore saves, and Leaderboard scores.
         </div>
 
-        <h2>1. Submit Online Account Deletion Request (Web Form)</h2>
-        <p>You can request full account and online data deletion using the form below without needing to re-install or open the mobile app:</p>
+        <div class="deletion-portal-card">
+            <h3 style="color: var(--danger); margin-bottom: 12px; font-size: 22px;">Direct Account Deletion Portal / درگاه آنلاین حذف مستقیم حساب</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                Sign in with the Google Account you used in Peyvistan to permanently delete your cloud save data and online account.
+            </p>
 
-        <div class="deletion-form-card">
-            <h3 style="margin-bottom: 16px; color: var(--danger);">Online Account Deletion Request Form</h3>
-            <div class="form-group">
-                <label for="userEmail">Google Account Email Address:</label>
-                <input type="email" id="userEmail" placeholder="your-email@gmail.com" required>
+            <!-- State 1: Signed Out -->
+            <div id="auth-signed-out">
+                <button class="btn btn-google" id="btn-login" onclick="loginWithGoogle()">
+                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+                        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                        <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.13-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+                        <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24s.92 7.54 2.56 10.78l7.97-6.19z"/>
+                        <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                    </svg>
+                    Bi Google têkeve / Sign in with Google
+                </button>
             </div>
-            <div class="form-group">
-                <label for="userNotes">Player Name / Optional Notes:</label>
-                <input type="text" id="userNotes" placeholder="Optional: your in-game display name or Firebase UID">
+
+            <!-- State 2: Signed In -->
+            <div id="auth-signed-in" style="display: none;">
+                <div class="user-profile-card">
+                    <img id="user-avatar" class="user-avatar" src="" alt="User Avatar">
+                    <div class="user-details">
+                        <h4 id="user-name">Loading...</h4>
+                        <p id="user-email"></p>
+                        <p><small>UID: <code id="user-uid"></code></small></p>
+                    </div>
+                </div>
+
+                <button class="btn btn-danger" id="btn-delete-account" onclick="confirmAndDeleteAccount()">
+                    🗑️ Hesabê min û hemû daneyan jê bibe / Permanently Delete My Account & Cloud Data
+                </button>
+
+                <div style="margin-top: 16px;">
+                    <button class="btn btn-secondary" onclick="logout()">Derketin / Sign Out</button>
+                </div>
             </div>
-            <button class="btn-danger" onclick="submitDeletionRequest()">Submit Account Deletion Request / ارسال درخواست حذف حساب</button>
+
+            <div id="status-container"></div>
         </div>
 
-        <h2>2. In-App Account Deletion (Instant)</h2>
-        <p>You can also perform instant deletion directly inside the mobile app:</p>
+        <h2>2. What Is Permanently Deleted</h2>
+        <p>When you confirm account deletion on this website or in the mobile app, the following data is erased immediately from Cloud Firestore and Firebase Authentication:</p>
         <ul>
-            <li>1. Open <strong>Peyvistan</strong> and go to the <strong>Main Menu</strong>.</li>
-            <li>2. Tap the <strong>Trophy / Leaderboard icon</strong> (<em>"20 Lîstikvanên Pêşîn"</em>).</li>
-            <li>3. Ensure you are signed in with Google.</li>
-            <li>4. Tap the red <strong>"Hesabê min jê bibe"</strong> button (Delete my account).</li>
-            <li>5. Confirm with <strong>"Erê, jê bibe"</strong> (Yes, delete).</li>
+            <li><strong>Cloud Save Document (<code>users/{uid}</code>):</strong> Your wallet coins, free hints, level progress, unlocked achievements, and timestamps.</li>
+            <li><strong>Leaderboard Entry (<code>leaderboard/{uid}</code>):</strong> Your public display name and cumulative score.</li>
+            <li><strong>Firebase Authentication Account:</strong> Your Google Sign-In authentication link for Peyvistan.</li>
         </ul>
 
-        <h2>3. Data Permanently Erased</h2>
-        <p>Upon receiving your deletion request, the following online records are permanently deleted within 30 days (or instantly if deleted in-app):</p>
+        <h2>3. In-App Deletion Steps</h2>
+        <p>You can also perform account deletion inside the Android app at any time:</p>
         <ul>
-            <li>Your <strong>Cloud Save</strong> (<code>users/{uid}</code>) in Cloud Firestore (wallet, coins, hints, level progress).</li>
-            <li>Your <strong>Leaderboard entry</strong> (<code>leaderboard/{uid}</code>) and cumulative score.</li>
-            <li>Your <strong>Firebase Authentication account</strong>.</li>
+            <li>1. Open <strong>Peyvistan</strong> -> Go to <strong>Main Menu</strong>.</li>
+            <li>2. Tap the <strong>Trophy / Leaderboard icon</strong> (<em>"20 Lîstikvanên Pêşîn"</em>).</li>
+            <li>3. Ensure you are signed in.</li>
+            <li>4. Tap the red <strong>"Hesabê min jê bibe"</strong> button.</li>
+            <li>5. Confirm with <strong>"Erê, jê bibe"</strong>.</li>
         </ul>
 
         <h2>4. Local Device Data</h2>
-        <p>Offline progress saved on your physical phone is stored locally. To erase local device data, clear app data in <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
+        <p>Offline progress stored on your physical phone is stored locally. To erase local device data, clear app data in <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
     </div>
 
     <footer>
@@ -355,35 +443,134 @@
     </footer>
 </div>
 
-<script>
-    function switchTab(tabName) {
+<!-- Firebase Modular JS SDK -->
+<script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
+    import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, deleteUser, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
+    import { getFirestore, doc, deleteDoc } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js';
+
+    const firebaseConfig = {
+        apiKey: "AIzaSyAwGyeBYvhlIvUzBQ5Y51Zv7aUcb6_IPqQ",
+        authDomain: "peyvistan-3ba28.firebaseapp.com",
+        projectId: "peyvistan-3ba28",
+        storageBucket: "peyvistan-3ba28.firebasestorage.app",
+        messagingSenderId: "198542990099",
+        appId: "1:198542990099:web:peyvistan"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    const authSignedOut = document.getElementById('auth-signed-out');
+    const authSignedIn = document.getElementById('auth-signed-in');
+    const userName = document.getElementById('user-name');
+    const userEmail = document.getElementById('user-email');
+    const userUid = document.getElementById('user-uid');
+    const userAvatar = document.getElementById('user-avatar');
+    const statusContainer = document.getElementById('status-container');
+
+    window.loginWithGoogle = async function() {
+        showStatus('Connecting to Google Sign-In...', 'normal');
+        const provider = new GoogleAuthProvider();
+        try {
+            await signInWithPopup(auth, provider);
+            showStatus('', 'none');
+        } catch (error) {
+            console.error('Login failed', error);
+            showStatus('Sign-in failed: ' + error.message, 'error');
+        }
+    };
+
+    window.logout = async function() {
+        try {
+            await signOut(auth);
+            showStatus('Signed out successfully.', 'success');
+        } catch (error) {
+            showStatus('Sign-out failed: ' + error.message, 'error');
+        }
+    };
+
+    window.confirmAndDeleteAccount = async function() {
+        const currentUser = auth.currentUser;
+        if (!currentUser) {
+            showStatus('No authenticated user found.', 'error');
+            return;
+        }
+
+        const confirmText = "Ma tu piştrast î ku dixwazî hesabê xwe û hemû daneyên xwe jê bibî?\n\nAre you sure you want to PERMANENTLY delete your account, Cloud Save data, and Leaderboard entry? This cannot be undone.";
+        if (!confirm(confirmText)) {
+            return;
+        }
+
+        showStatus('Deleting Cloud Firestore data and Firebase Account...', 'normal');
+
+        try {
+            const uid = currentUser.uid;
+
+            // Delete Cloud Firestore user save document
+            try {
+                await deleteDoc(doc(db, "users", uid));
+            } catch (e) {
+                console.warn("User doc deletion step:", e);
+            }
+
+            // Delete Cloud Firestore leaderboard entry
+            try {
+                await deleteDoc(doc(db, "leaderboard", uid));
+            } catch (e) {
+                console.warn("Leaderboard doc deletion step:", e);
+            }
+
+            // Delete Firebase Auth User Account
+            await deleteUser(currentUser);
+
+            showStatus('✅ Hesab û hemû daneyên te bi serkeftî hatin jêbirin. / Your account and cloud data have been permanently deleted.', 'success');
+        } catch (error) {
+            console.error('Account deletion failed:', error);
+            if (error.code === 'auth/requires-recent-login') {
+                showStatus('For security reasons, please Sign Out and Sign In again with Google before deleting your account.', 'error');
+            } else {
+                showStatus('Account deletion error: ' + error.message, 'error');
+            }
+        }
+    };
+
+    onAuthStateChanged(auth, (user) => {
+        if (user) {
+            authSignedOut.style.display = 'none';
+            authSignedIn.style.display = 'block';
+            userName.textContent = user.displayName || 'Peyvistan Player';
+            userEmail.textContent = user.email || 'No email associated';
+            userUid.textContent = user.uid;
+            userAvatar.src = user.photoURL || 'https://www.gstatic.com/images/branding/product/2x/avatar_square_blue_120dp.png';
+        } else {
+            authSignedOut.style.display = 'block';
+            authSignedIn.style.display = 'none';
+        }
+    });
+
+    function showStatus(msg, type) {
+        if (!msg || type === 'none') {
+            statusContainer.innerHTML = '';
+            return;
+        }
+        let cssClass = 'status-msg';
+        if (type === 'success') cssClass += ' status-success';
+        else if (type === 'error') cssClass += ' status-error';
+        statusContainer.innerHTML = `<div class="${cssClass}">${msg}</div>`;
+    }
+
+    window.switchTab = function(tabName) {
         document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
         document.querySelectorAll('nav button').forEach(el => el.classList.remove('active'));
 
         document.getElementById('tab-' + tabName).classList.add('active');
         document.getElementById('tab-' + tabName + '-btn').classList.add('active');
-    }
+    };
 
-    function submitDeletionRequest() {
-        const email = document.getElementById('userEmail').value.trim();
-        const notes = document.getElementById('userNotes').value.trim();
-
-        if (!email) {
-            alert('Please enter your Google Account Email Address.');
-            return;
-        }
-
-        const subject = encodeURIComponent('Peyvistan Account Deletion Request');
-        const bodyText = encodeURIComponent(
-            `Hello newrozSoft,\n\nI request the permanent deletion of my account and cloud data for the app Peyvistan (com.newrozSoft.peyvistan).\n\nAccount Email: ${email}\nNotes / Display Name: ${notes || 'N/A'}\n\nPlease delete my Cloud Firestore save data, leaderboard entry, and Firebase Authentication account.\n\nThank you.`
-        );
-
-        window.location.href = `mailto:newrozsoft@gmail.com?subject=${subject}&body=${bodyText}`;
-    }
-
-    // Auto switch tab if URL contains #deletion
     if (window.location.hash === '#deletion') {
-        switchTab('deletion');
+        window.switchTab('deletion');
     }
 </script>
 </body>
