@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy & Account Deletion — Peyvistan</title>
+    <title>Peyvistan — Privacy Policy & Account Deletion / Rêzbenda Taybetmendiyê û Jêbirina Hesabê</title>
     <style>
         :root {
             --primary: #00695c;
@@ -50,7 +50,7 @@
         }
 
         .container {
-            max-width: 860px;
+            max-width: 880px;
             margin: 0 auto;
             background: var(--surface);
             padding: 40px;
@@ -63,7 +63,33 @@
             text-align: center;
             padding-bottom: 24px;
             border-bottom: 2px solid var(--border);
-            margin-bottom: 32px;
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .lang-btn {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
         }
 
         .app-badge {
@@ -81,7 +107,7 @@
 
         h1 {
             color: var(--primary);
-            font-size: 28px;
+            font-size: 26px;
             margin-bottom: 8px;
         }
 
@@ -93,10 +119,6 @@
         .meta a {
             color: var(--primary);
             text-decoration: none;
-        }
-
-        .meta a:hover {
-            text-decoration: underline;
         }
 
         nav {
@@ -301,83 +323,156 @@
 
 <div class="container">
     <header>
+        <div class="lang-switch">
+            <button class="lang-btn active" id="lang-en-btn" onclick="setLang('en')">English</button>
+            <button class="lang-btn" id="lang-ku-btn" onclick="setLang('ku')">Kurdî (Kurmancî)</button>
+        </div>
         <div class="app-badge">P</div>
-        <h1>Peyvistan — Privacy Policy & Direct Account Deletion</h1>
+        <h1 id="header-title">Peyvistan — Privacy Policy & Account Deletion</h1>
         <p class="meta">
-            <strong>App:</strong> Peyvistan (<code>com.newrozSoft.peyvistan</code>) |
-            <strong>Developer:</strong> newrozSoft (Walî Bedelpûr) |
-            <strong>Last updated:</strong> December 29, 2026
+            <strong>App / Bername:</strong> Peyvistan (<code>com.newrozSoft.peyvistan</code>) |
+            <strong>Developer / Pêşdebir:</strong> newrozSoft (Walî Bedelpûr) |
+            <strong>Last updated / Dîrok:</strong> December 29, 2026
         </p>
     </header>
 
     <nav>
-        <button id="tab-privacy-btn" class="active" onclick="switchTab('privacy')">Privacy Policy</button>
-        <button id="tab-deletion-btn" onclick="switchTab('deletion')">Direct Account Deletion / حذف حساب</button>
+        <button id="tab-privacy-btn" class="active" onclick="switchTab('privacy')">
+            <span class="lang-en">Privacy Policy</span>
+            <span class="lang-ku" style="display:none;">Rêzbenda Taybetmendiyê</span>
+        </button>
+        <button id="tab-deletion-btn" onclick="switchTab('deletion')">
+            <span class="lang-en">Direct Account Deletion</span>
+            <span class="lang-ku" style="display:none;">Jêbirina Hesabê</span>
+        </button>
     </nav>
 
     <!-- PRIVACY POLICY TAB -->
     <div id="tab-privacy" class="tab-content active">
-        <div class="highlight-box">
-            <strong>Summary:</strong> Peyvistan is played <strong>100% offline</strong> without mandatory registration. We do not show ads, sell personal data, or use tracking analytics. Online features are used solely when you voluntarily sign in with Google for cloud backup and leaderboards.
+        <!-- English Privacy Policy -->
+        <div class="lang-en">
+            <div class="highlight-box">
+                <strong>Summary:</strong> Peyvistan is played <strong>100% offline</strong> without mandatory registration. We do not show ads, sell personal data, or use tracking analytics. Online features are used solely when you voluntarily sign in with Google for cloud backup and leaderboards.
+            </div>
+
+            <h2>1. Executive Overview</h2>
+            <p>Peyvistan ("the Game", "we", "us") is a Kurdish (Kurmanji) word puzzle game developed for Android devices. This policy outlines how information is handled within the application.</p>
+
+            <h2>2. Information Stored Locally on Your Device</h2>
+            <p>The Game stores progress data strictly on your local device using Android Room Database and DataStore Preferences:</p>
+            <ul>
+                <li><strong>Game Progress:</strong> Level completions, star ratings, high scores, target words and bonus words found, revealed cells, and hint counts.</li>
+                <li><strong>Wallet & Economy:</strong> Virtual coin balance, free hint counts, active level, and chest milestone progress.</li>
+                <li><strong>Achievements:</strong> Unlocked achievement progress and timestamps.</li>
+                <li><strong>Settings:</strong> Sound effect and vibration toggles, active language, and onboarding state.</li>
+            </ul>
+            <p>This data stays on your physical device and is deleted when you clear app data or uninstall the application.</p>
+
+            <h2>3. Optional Online Features (Google Sign-In & Firebase)</h2>
+            <p>If you choose to sign in with Google to use cloud backup and public leaderboards, the Game connects to Google Play Services / Credential Manager and Firebase Authentication.</p>
+            <ul>
+                <li><strong>Firebase User ID (UID):</strong> A unique technical identifier assigned to your authenticated session.</li>
+                <li><strong>Display Name:</strong> Your Google profile display name (or defaulted to "Lîstikvan" if not set).</li>
+                <li><strong>Email Address:</strong> Handled by Firebase Auth for authentication and account verification; never used for marketing or disclosed to third parties.</li>
+                <li><strong>Cloud Save (<code>users/{uid}</code>):</strong> Backs up wallet state, level completion, achievements, and sync timestamps to Cloud Firestore for cross-device restore.</li>
+                <li><strong>Leaderboard (<code>leaderboard/{uid}</code>):</strong> Stores your display name and cumulative level score. The top 20 player ranks are visible to other signed-in users.</li>
+            </ul>
+
+            <h2>4. Permissions Used</h2>
+            <ul>
+                <li><code>android.permission.INTERNET</code> — Required exclusively for Google Sign-In, Cloud Save backup, and Leaderboard fetching.</li>
+                <li><code>android.permission.VIBRATE</code> — Provides tactile haptic feedback during word selection (can be disabled in Settings).</li>
+            </ul>
+
+            <h2>5. Third-Party Services & Links</h2>
+            <p>Online capabilities utilize Google services operating under encrypted HTTPS connections:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy & Security Guidelines</a></li>
+            </ul>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Peyvistan is a general-audience word game and does not target children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+            <h2>7. Contact & Developer Details</h2>
+            <div class="contact-card">
+                <p><strong>Developer:</strong> newrozSoft (Walî Bedelpûr)</p>
+                <p><strong>Email:</strong> <a href="mailto:newrozsoft@gmail.com">newrozsoft@gmail.com</a></p>
+                <p><strong>Repository:</strong> <a href="https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion" target="_blank" rel="noopener">https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion</a></p>
+            </div>
         </div>
 
-        <h2>1. Executive Overview</h2>
-        <p>Peyvistan ("the Game", "we", "us") is a Kurdish (Kurmanji) word puzzle game developed for Android devices. This policy outlines how information is handled within the application.</p>
+        <!-- Kurmancî Privacy Policy -->
+        <div class="lang-ku" style="display:none;">
+            <div class="highlight-box">
+                <strong>Pirmeyên Serekî:</strong> Peyvistan <strong>100% offline</strong> tê lîstin û tu qeydkirin naxe neçariyê. Em reklaman nîşan nadin, daneyên kesane nafiroşin û amûrên şopandinê bikar naynin. Taybetmendiyên serhêl tenê gava ku tu bi daxwaza xwe bi Google re têkevî ji bo parastina ewrî û tabloya lîstikvanan têne bikar anîn.
+            </div>
 
-        <h2>2. Information Stored Locally on Your Device</h2>
-        <p>The Game stores progress data strictly on your local device using Android Room Database and DataStore Preferences:</p>
-        <ul>
-            <li><strong>Game Progress:</strong> Level completions, star ratings, high scores, target words and bonus words found, revealed cells, and hint counts.</li>
-            <li><strong>Wallet & Economy:</strong> Virtual coin balance, free hint counts, active level, and chest milestone progress.</li>
-            <li><strong>Achievements:</strong> Unlocked achievement progress and timestamps.</li>
-            <li><strong>Settings:</strong> Sound effect and vibration toggles, active language, and onboarding state.</li>
-        </ul>
-        <p>This data stays on your physical device and is deleted when you clear app data or uninstall the application.</p>
+            <h2>1. Derbarê Lîstikê De</h2>
+            <p>Peyvistan ("Lîstik", "em") lîstikeke bulmacayê ya peyvên Kurdî (Kurmancî) ye ji bo cihazên Android hatî amadekirin. Ev rêzbend diyar dike ku zanyarî çawa di nav lîstikê de têne parastin.</p>
 
-        <h2>3. Optional Online Features (Google Sign-In & Firebase)</h2>
-        <p>If you choose to sign in with Google to use cloud backup and public leaderboards, the Game connects to Google Play Services / Credential Manager and Firebase Authentication.</p>
-        <ul>
-            <li><strong>Firebase User ID (UID):</strong> A unique technical identifier assigned to your authenticated session.</li>
-            <li><strong>Display Name:</strong> Your Google profile display name (or defaulted to "Lîstikvan" if not set).</li>
-            <li><strong>Email Address:</strong> Handled by Firebase Auth for authentication and account verification; never used for marketing or disclosed to third parties.</li>
-            <li><strong>Cloud Save (<code>users/{uid}</code>):</strong> Backs up wallet state, level completion, achievements, and sync timestamps to Cloud Firestore for cross-device restore.</li>
-            <li><strong>Leaderboard (<code>leaderboard/{uid}</code>):</strong> Stores your display name and cumulative level score. The top 20 player ranks are visible to other signed-in users.</li>
-        </ul>
+            <h2>2. Daneyên ku li ser Cîhazê Têne Parastin</h2>
+            <p>Lîstik daneyên pêşveçûnê tenê li ser cîhaza te di sekoyên Room Database û DataStore Preferences de diparêze:</p>
+            <ul>
+                <li><strong>Pêşveçûna Lîstikê:</strong> Astên qedandî, stêrk, pûan, peyvên hatine dîtin, peyvên zêde û hejmara alîkariyan.</li>
+                <li><strong>Xezîne û Pûan:</strong> Hejmara zêran, alîkariyên belaş, asta çalak û pêşveçûna sindoqan.</li>
+                <li><strong>Serkeftin:</strong> Serkeftinên vebûyî û dema vebûnê.</li>
+                <li><strong>Mîheng:</strong> Deng, lerizîn (vibration), ziman û rewşa destpêkê.</li>
+            </ul>
+            <p>Ev dane li ser cîhaza te dimînin û gava ku tu daneyên lîstikê paqij bikî an lîstikê jê bibî, têne jêbirin.</p>
 
-        <h2>4. Permissions Used</h2>
-        <ul>
-            <li><code>android.permission.INTERNET</code> — Required exclusively for Google Sign-In, Cloud Save backup, and Leaderboard fetching.</li>
-            <li><code>android.permission.VIBRATE</code> — Provides tactile haptic feedback during word selection (can be disabled in Settings).</li>
-        </ul>
+            <h2>3. Taybetmendiyên Serhêl yên Dilxwazî (Google Sign-In & Firebase)</h2>
+            <p>Ger tu bi daxwaza xwe bi hesabê Google têkevî serhêl, lîstik xizmetên Google Play Services û Firebase Authentication bikar tîne.</p>
+            <ul>
+                <li><strong>Firebase User ID (UID):</strong> Nasنامeya naskirinê ya taybet a hesabê te.</li>
+                <li><strong>Navê Nimayişê:</strong> Navê te yê профиla Google (an jî navê berê "Lîstikvan").</li>
+                <li><strong>Navnîşana Emailê:</strong> Ji bo piştrastkirin û birêvebirina hesabê tê bikar anîn; ti carî ji bo bazarganiyê nayê bikar anîn.</li>
+                <li><strong>Parastina Ewrî (<code>users/{uid}</code>):</strong> Zêr, alîkarî, ast û serkeftinên te di Cloud Firestore de têne parastin da ku li cîhazên din bête vegerandin.</li>
+                <li><strong>Tabloya Lîstikvanan (<code>leaderboard/{uid}</code>):</strong> Nav û pûana te di lîsteya 20 lîstikvanên pêşîn de tê nîşandan.</li>
+            </ul>
 
-        <h2>5. Third-Party Services & Links</h2>
-        <p>Online capabilities utilize Google services operating under encrypted HTTPS connections:</p>
-        <ul>
-            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy & Security Guidelines</a></li>
-        </ul>
+            <h2>4. Destûrên Lîstikê (Permissions)</h2>
+            <ul>
+                <li><code>android.permission.INTERNET</code> — Tenê ji bo têketina Google, parastina ewrî û tabloya lîstikvanan tê bikar anîn.</li>
+                <li><code>android.permission.VIBRATE</code> — Ji bo lerizîna di dema hilbijartina tîpan de (di Mîhengan de tê girtin).</li>
+            </ul>
 
-        <h2>6. Children's Privacy</h2>
-        <p>Peyvistan is a general-audience word game and does not target children under the age of 13. We do not knowingly collect personal information from children.</p>
+            <h2>5. Xizmetên Aliyê Sêyemîn</h2>
+            <p>Xizmetên serhêl di bin girêdanên ewle yên HTTPS de dixebitin:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Rêzbenda Taybetmendiyê ya Google</a></li>
+                <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Ewlehiya Firebase</a></li>
+            </ul>
 
-        <h2>7. Contact & Developer Details</h2>
-        <div class="contact-card">
-            <p><strong>Developer:</strong> newrozSoft (Walî Bedelpûr)</p>
-            <p><strong>Email:</strong> <a href="mailto:newrozsoft@gmail.com">newrozsoft@gmail.com</a></p>
-            <p><strong>Repository:</strong> <a href="https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion" target="_blank" rel="noopener">https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion</a></p>
+            <h2>6. Taybetmendiya Zarokan</h2>
+            <p>Peyvistan lîstikek giştî ye û ji bo zarokên bin 13 salî re bi taybetî nehatîye amadekirin. Em zanyariyên kesane ji zarokan kom nakin.</p>
+
+            <h2>7. Têkilî û Pêşdebir</h2>
+            <div class="contact-card">
+                <p><strong>Pêşdebir:</strong> newrozSoft (Walî Bedelpûr)</p>
+                <p><strong>Email:</strong> <a href="mailto:newrozsoft@gmail.com">newrozsoft@gmail.com</a></p>
+                <p><strong>Malper / Repository:</strong> <a href="https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion" target="_blank" rel="noopener">https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion</a></p>
+            </div>
         </div>
     </div>
 
     <!-- ACCOUNT DELETION TAB -->
     <div id="tab-deletion" class="tab-content">
         <div class="danger-box">
-            <strong>Direct Web Account Deletion (ورود با اکانت گوگل و حذف مستقیم):</strong> In compliance with Google Play User Data Policy, you can sign in with your Google account right here on this website to directly view and permanently delete your online account, Cloud Firestore saves, and Leaderboard scores.
+            <strong class="lang-en">Direct Web Account Deletion:</strong>
+            <strong class="lang-ku" style="display:none;">Jêbirina Rastrast a Hesabê li ser Malperê:</strong>
+            <span class="lang-en">In compliance with Google Play User Data Policy, you can sign in with your Google account right here on this website to directly view and permanently delete your online account, Cloud Firestore saves, and Leaderboard scores.</span>
+            <span class="lang-ku" style="display:none;">Li gorî zagonên Google Playê, tu dikarî li vir rasterast bi hesabê xwe yê Google têkevî malperê û hesabê xwe û hemû daneyên xwe yên ewrî bi tevahî jê bibî.</span>
         </div>
 
         <div class="deletion-portal-card">
-            <h3 style="color: var(--danger); margin-bottom: 12px; font-size: 22px;">Direct Account Deletion Portal / درگاه آنلاین حذف مستقیم حساب</h3>
+            <h3 style="color: var(--danger); margin-bottom: 12px; font-size: 22px;">
+                <span class="lang-en">Direct Account Deletion Portal</span>
+                <span class="lang-ku" style="display:none;">Dergehê Jêbirina Rastrast a Hesabê</span>
+            </h3>
             <p style="color: var(--text-secondary); margin-bottom: 20px;">
-                Sign in with the Google Account you used in Peyvistan to permanently delete your cloud save data and online account.
+                <span class="lang-en">Sign in with the Google Account you used in Peyvistan to permanently delete your cloud save data and online account.</span>
+                <span class="lang-ku" style="display:none;">Bi hesabê Google yê ku te di Peyvistanê de bikar aniye têkeve da ku hesab û daneyên te yên ewrî bi tevahî bên jêbirin.</span>
             </p>
 
             <!-- State 1: Signed Out -->
@@ -389,7 +484,8 @@
                         <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24s.92 7.54 2.56 10.78l7.97-6.19z"/>
                         <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
                     </svg>
-                    Bi Google têkeve / Sign in with Google
+                    <span class="lang-en">Sign in with Google</span>
+                    <span class="lang-ku" style="display:none;">Bi Google Têkeve</span>
                 </button>
             </div>
 
@@ -405,37 +501,53 @@
                 </div>
 
                 <button class="btn btn-danger" id="btn-delete-account" onclick="confirmAndDeleteAccount()">
-                    🗑️ Hesabê min û hemû daneyan jê bibe / Permanently Delete My Account & Cloud Data
+                    <span class="lang-en">🗑️ Permanently Delete My Account & Cloud Data</span>
+                    <span class="lang-ku" style="display:none;">🗑️ Hesabê min û hemû daneyên min jê bibe</span>
                 </button>
 
                 <div style="margin-top: 16px;">
-                    <button class="btn btn-secondary" onclick="logout()">Derketin / Sign Out</button>
+                    <button class="btn btn-secondary" onclick="logout()">
+                        <span class="lang-en">Sign Out</span>
+                        <span class="lang-ku" style="display:none;">Derketin</span>
+                    </button>
                 </div>
             </div>
 
             <div id="status-container"></div>
         </div>
 
-        <h2>2. What Is Permanently Deleted</h2>
-        <p>When you confirm account deletion on this website or in the mobile app, the following data is erased immediately from Cloud Firestore and Firebase Authentication:</p>
+        <h2>
+            <span class="lang-en">2. What Is Permanently Deleted</span>
+            <span class="lang-ku" style="display:none;">2. Çi Tê Jêbirin</span>
+        </h2>
+        <p class="lang-en">When you confirm account deletion on this website or in the mobile app, the following data is erased immediately from Cloud Firestore and Firebase Authentication:</p>
+        <p class="lang-ku" style="display:none;">Gava ku tu jêbirina hesabê di vê malperê de an di lîstikê de piştrast bikî, ev daneyên jêrîn di cih de ji Firebase têne jêbirin:</p>
         <ul>
-            <li><strong>Cloud Save Document (<code>users/{uid}</code>):</strong> Your wallet coins, free hints, level progress, unlocked achievements, and timestamps.</li>
-            <li><strong>Leaderboard Entry (<code>leaderboard/{uid}</code>):</strong> Your public display name and cumulative score.</li>
-            <li><strong>Firebase Authentication Account:</strong> Your Google Sign-In authentication link for Peyvistan.</li>
+            <li><strong>Cloud Save Document (<code>users/{uid}</code>):</strong> Wallet coins, free hints, level progress, unlocked achievements, and timestamps. / Zêr, alîkarî, pêşveçûn û serkeftinên te.</li>
+            <li><strong>Leaderboard Entry (<code>leaderboard/{uid}</code>):</strong> Your public display name and cumulative score. / Nav û pûana te di lîsteya lîstikvanan de.</li>
+            <li><strong>Firebase Authentication Account:</strong> Your Google Sign-In authentication link for Peyvistan. / Hesabê te yê Firebase Auth.</li>
         </ul>
 
-        <h2>3. In-App Deletion Steps</h2>
-        <p>You can also perform account deletion inside the Android app at any time:</p>
+        <h2>
+            <span class="lang-en">3. In-App Deletion Steps</span>
+            <span class="lang-ku" style="display:none;">3. Rêya Jêbirina di Nav Lîstikê De</span>
+        </h2>
+        <p class="lang-en">You can also perform account deletion inside the Android app at any time:</p>
+        <p class="lang-ku" style="display:none;">Tu dikarî her dem di nav lîstikê de jî hesabê xwe jê bibî:</p>
         <ul>
-            <li>1. Open <strong>Peyvistan</strong> -> Go to <strong>Main Menu</strong>.</li>
+            <li>1. Open <strong>Peyvistan</strong> -> Go to <strong>Main Menu</strong> / Birincî menuyê.</li>
             <li>2. Tap the <strong>Trophy / Leaderboard icon</strong> (<em>"20 Lîstikvanên Pêşîn"</em>).</li>
-            <li>3. Ensure you are signed in.</li>
+            <li>3. Ensure you are signed in / Bi Google têkeve.</li>
             <li>4. Tap the red <strong>"Hesabê min jê bibe"</strong> button.</li>
             <li>5. Confirm with <strong>"Erê, jê bibe"</strong>.</li>
         </ul>
 
-        <h2>4. Local Device Data</h2>
-        <p>Offline progress stored on your physical phone is stored locally. To erase local device data, clear app data in <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
+        <h2>
+            <span class="lang-en">4. Local Device Data</span>
+            <span class="lang-ku" style="display:none;">4. Daneyên Cîhazê</span>
+        </h2>
+        <p class="lang-en">Offline progress stored on your physical phone is stored locally. To erase local device data, clear app data in <strong>Android Settings → Apps → Peyvistan → Storage → Clear Data</strong> or uninstall the app.</p>
+        <p class="lang-ku" style="display:none;">Daneyên li ser cîhazê dimînin. Ji bo paqijkirinê di mîhengên Androidê de biçin <strong>Mîheng ➔ Bername ➔ Peyvistan ➔ Storage ➔ Clear Data</strong> an jî lîstikê jê bibin.</p>
     </div>
 
     <footer>
@@ -478,7 +590,11 @@
             showStatus('', 'none');
         } catch (error) {
             console.error('Login failed', error);
-            showStatus('Sign-in failed: ' + error.message, 'error');
+            if (error.code === 'auth/unauthorized-domain') {
+                showStatus('Firebase Authorization Error: Domain "newrozsoft.github.io" is not in Authorized Domains. Please add "newrozsoft.github.io" in Firebase Console -> Authentication -> Settings -> Authorized domains.', 'error');
+            } else {
+                showStatus('Sign-in failed: ' + error.message, 'error');
+            }
         }
     };
 
@@ -567,6 +683,22 @@
 
         document.getElementById('tab-' + tabName).classList.add('active');
         document.getElementById('tab-' + tabName + '-btn').classList.add('active');
+    };
+
+    window.setLang = function(lang) {
+        const isKu = lang === 'ku';
+        document.querySelectorAll('.lang-en').forEach(el => el.style.display = isKu ? 'none' : '');
+        document.querySelectorAll('.lang-ku').forEach(el => el.style.display = isKu ? '' : 'none');
+
+        document.getElementById('lang-en-btn').classList.toggle('active', !isKu);
+        document.getElementById('lang-ku-btn').classList.toggle('active', isKu);
+
+        const headerTitle = document.getElementById('header-title');
+        if (headerTitle) {
+            headerTitle.textContent = isKu
+                ? 'Peyvistan — Rêzbenda Taybetmendiyê û Jêbirina Hesabê'
+                : 'Peyvistan — Privacy Policy & Account Deletion';
+        }
     };
 
     if (window.location.hash === '#deletion') {
