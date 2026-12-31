@@ -1,7 +1,7 @@
-# Account Deletion Policy — Peyvistan / Rêzbenda Jêbirina Hesabê — Peyvistan
+# Account Deletion Policy — PEYVAN / Rêzbenda Jêbirina Hesabê — PEYVAN
 
 **Last updated / Dîrok:** December 29, 2026  
-**App / Bername:** Peyvistan (`com.newrozSoft.peyvistan`)  
+**App / Bername:** PEYVAN (`com.newrozSoft.peyvistan`)  
 **Developer / Pêşdebir:** newrozSoft (Walî Bedelpûr)  
 **Contact / Têkilî:** navdar2000@gmail.com  
 **Web Portal / Malper:** [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/#deletion)
@@ -17,7 +17,7 @@ Users can directly sign in and permanently delete their online account, Cloud Fi
 3. Click **"Permanently Delete My Account & Cloud Data"**.
 
 ### 2. In-App Account Deletion
-1. Open **Peyvistan** -> Go to **Main Menu**.
+1. Open **PEYVAN** -> Go to **Main Menu**.
 2. Tap the **Trophy / Leaderboard icon** (*"20 Lîstikvanên Pêşîn"*).
 3. Tap **"Hesabê min jê bibe"** (Delete my account) and confirm.
 
@@ -32,7 +32,7 @@ Tu dikarî rasterast li ser malpera me bi hesabê xwe yê Google têkevî û hes
 3. Bişkoja sor **"Hesabê min û hemû daneyên min jê bibe"** bitikînin.
 
 ### 2. Jêbirina di Nav Lîstikê De
-1. Lîstika **Peyvistan** vekin ➔ Herin Menuyê.
+1. Lîstika **PEYVAN** vekin ➔ Herin Menuyê.
 2. Icona **Tabloya Lîstikvanan** bitikînin.
 3. Bişkoja sor **"Hesabê min jê bibe"** bitikînin û piştrast bikin.
 

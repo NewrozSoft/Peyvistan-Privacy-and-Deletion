@@ -1,7 +1,7 @@
-# Privacy Policy — Peyvistan / Rêzbenda Taybetmendiyê — Peyvistan
+# Privacy Policy — PEYVAN / Rêzbenda Taybetmendiyê — PEYVAN
 
 **Last updated / Dîrok:** December 29, 2026  
-**App / Bername:** Peyvistan (`com.newrozSoft.peyvistan`)  
+**App / Bername:** PEYVAN (`com.newrozSoft.peyvistan`)  
 **Developer / Pêşdebir:** newrozSoft (Walî Bedelpûr)  
 **Contact / Têkilî:** navdar2000@gmail.com  
 **Web Page / Malper:** [https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/](https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/)
@@ -45,7 +45,7 @@ You can delete your account directly on our website at [https://newrozsoft.githu
 ## Benda Kurmancî (Kurdish Kurmanji Version)
 
 ### 1. Kurte
-- Peyvistan **100% offline** tê lîstin û tu qeydkirinê naxe neçariyê.
+- PEYVAN **100% offline** tê lîstin û tu qeydkirinê naxe neçariyê.
 - Em reklaman nîşan nadin, daneyên kesane nafiroşin û amûrên şopandinê bikar naynin.
 - Daneyên te serhêl nabin heya ku tu bi daxwaza xwe bi hesabê Google têkevî ji bo parastina ewrî û tabloya lîstikvanan.
 - Tu dikarî her dem hesabê xwe û daneyên xwe di nav lîstikê de an li ser malperê bi tevahî jê bibî.

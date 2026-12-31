@@ -1,6 +1,6 @@
-# Privacy Policy & Account Deletion — Peyvistan
+# Privacy Policy & Account Deletion — PEYVAN
 
-This repository (`https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion`) hosts the official **Privacy Policy** and **Account Deletion Web Portal** for the Android application **Peyvistan** (`com.newrozSoft.peyvistan`), published by **newrozSoft (Walî Bedelpûr)**.
+This repository (`https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion`) hosts the official **Privacy Policy** and **Account Deletion Web Portal** for the Android application **PEYVAN** (`com.newrozSoft.peyvistan`), published by **newrozSoft (Walî Bedelpûr)**.
 
 ---
 
@@ -13,11 +13,11 @@ This repository (`https://github.com/NewrozSoft/Peyvistan-Privacy-and-Deletion`)
 ## Privacy Policy
 
 **Last updated:** December 29, 2026  
-**App:** Peyvistan (`com.newrozSoft.peyvistan`)  
+**App:** PEYVAN (`com.newrozSoft.peyvistan`)  
 **Developer:** newrozSoft (Walî Bedelpûr)  
 **Contact Email:** [navdar2000@gmail.com](mailto:navdar2000@gmail.com)  
 
-Peyvistan ("the Game", "we", "us") is a Kurdish (Kurmanji) word puzzle game for Android. This policy explains what information the Game processes, why, and how user privacy is safeguarded.
+PEYVAN ("the Game", "we", "us") is a Kurdish (Kurmanji) word puzzle game for Android. This policy explains what information the Game processes, why, and how user privacy is safeguarded.
 
 ### 1. Key Principles
 - **100% Offline Gameplay:** The main campaign is completely playable without registration or internet access.
@@ -54,7 +54,7 @@ Users can request deletion directly via our web portal without reinstalling the 
 3. Click **"Submit Account Deletion Request"**.
 
 ### Option 2: In-App Instant Deletion
-1. Open **Peyvistan** -> Go to **Main Menu**.
+1. Open **PEYVAN** -> Go to **Main Menu**.
 2. Tap the **Leaderboard (trophy icon)**.
 3. Sign in with Google if not already signed in.
 4. Tap **"Hesabê min jê bibe"** (Delete my account).

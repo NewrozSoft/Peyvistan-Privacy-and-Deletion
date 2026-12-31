@@ -1,4 +1,4 @@
-# Peyvistan — Google Play Store Listing Description / Daxuyaniya Google Play
+# PEYVAN — Google Play Store Listing Description / Daxuyaniya Google Play
 
 ---
 
@@ -14,15 +14,15 @@ Kurdish word puzzle game. 700 exciting levels and 100% offline!
 
 ## 📜 Full Description / Daxuyaniya Dirêj (Google Play Store)
 
-**PEYVISTAN — Cîhana Peyvên Kurdî**
+**PEYVAN — Cîhana Peyvên Kurdî**
 
-Hun bi xêr hatin Peyvistanê! Lîstika profesyonel û dewlemend a bulmaca û derxistina peyvên Kurdî (Kurmancî).
+Hun bi xêr hatin PEYVANê! Lîstika profesyonel û dewlemend a bulmaca û derxistina peyvên Kurdî (Kurmancî).
 
-Peyvistan hatîye amadekirin ji bo parastin, fêrbûn û geşedana ferhenga dewlemend a zimanê Kurdî. Bi tiliya xwe tîpên li ser çerxê bide hev, peyvên veşartî yên di torê de bibîne û zanyariya xwe ya ferhengê biceribîne!
+PEYVAN hatîye amadekirin ji bo parastin, fêrbûn û geşedana ferhenga dewlemend a zimanê Kurdî. Bi tiliya xwe tîpên li ser çerxê bide hev, peyvên veşartî yên di torê de bibîne û zanyariya xwe ya ferhengê biceribîne!
 
 ---
 
-### 🌟 Taybetmendiyên Serekî yên Peyvistanê:
+### 🌟 Taybetmendiyên Serekî yên PEYVANê:
 
 - 🧩 **700 Astên Balkêş:** 700 ast di 14 kategoriyên cûda û dewlemend de hatine sêwirandin ji astên hêsan heya zehmet.
 - 📴 **100% Offline (Bê Înternet):** Ji bo lîstina kampanyayê tu hewcedarî bi înternetê nîne. Di her dem û cihî de azadane bilîze.
@@ -47,4 +47,4 @@ Peyvistan hatîye amadekirin ji bo parastin, fêrbûn û geşedana ferhenga dewl
 - **Email:** navdar2000@gmail.com
 - **Mala Perê / Privacy Policy:** https://newrozsoft.github.io/Peyvistan-Privacy-and-Deletion/
 
-Peyvistanê niha daxîne û bikeve nav cîhana rengîn a peyvên Kurdî!
+PEYVANê niha daxîne û bikeve nav cîhana rengîn a peyvên Kurdî!
